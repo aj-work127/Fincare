@@ -38,10 +38,21 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 
 
-// Team Name :- Ethical Coders
-// Team Members Name :- Ajinkya Biradar , Deepali Kumbhar 
-// Project Name :- Fincare Ai.
-   Project Abstract :-
-   Tech Stack :- Nextjs framework ,Reactjs ,Neon DBgit 
+ Team Name :- Ethical Coders
+ Team Members Name :- Ajinkya Biradar ,
+                      Deepali Kumbhar ,
+                      Mahima Pawar
+  Project Name :- Fincare Ai
+Project Abstract :-Fincare AI is an intelligent financial management platform that combines the 
+     power of Artificial Intelligence with the expertise of Certified Accountants (CAs) to make 
+     personal finance simple, affordable, and accessible for everyone. It helps users manage 
+     budgeting, taxes, investments, and expense tracking through smart AI tools and real-time 
+     professional support. With integrated financial calculators, insights, and AI-driven
+     recommendations, Fincare AI empowers individuals to make informed financial decisions and 
+     improve their financial literacy.
+
+     By bridging the gap between technology and expert guidance, Fincare AI aims to reduce
+     financial stress, enhance literacy, and promote financial independence for millions of users.
+Tech Stack :- Nextjs framework ,Reactjs ,Neon DB, clerk .
 
    
