@@ -42,7 +42,11 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
  Team Members Name :- Ajinkya Biradar ,
                       Deepali Kumbhar ,
                       Mahima Pawar
-  Project Name :- Fincare Ai
+  
+  
+Project Name :- Fincare Ai
+
+
 Project Abstract :-Fincare AI is an intelligent financial management platform that combines the 
      power of Artificial Intelligence with the expertise of Certified Accountants (CAs) to make 
      personal finance simple, affordable, and accessible for everyone. It helps users manage 
@@ -53,6 +57,9 @@ Project Abstract :-Fincare AI is an intelligent financial management platform th
 
      By bridging the gap between technology and expert guidance, Fincare AI aims to reduce
      financial stress, enhance literacy, and promote financial independence for millions of users.
+
+
+
 Tech Stack :- Nextjs framework ,Reactjs ,Neon DB, clerk .
 
    
